@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "CDP Agent Tab Groups",
+  "version": "1.0.0",
+  "description": "Local helper extension allowing cdp.py to group agent-managed tabs by task name.",
+  "permissions": [
+    "tabs",
+    "tabGroups"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
